@@ -1,0 +1,30 @@
+ 1.	Project Title : 
+Menu Driven Billing Calculator using Python. 
+____________________________________________________________
+________ 
+2.	Problem Statement : 
+To design and implement a menu driven billing calculator that allows the user to perform basic arithmetic operations such as addition, subtraction, multiplication, division, view total bill amount, and exit the program. 
+____________________________________________________________
+_________ 
+3.	Objective : 
+•	To perform basic billing calculations. 
+•	To use menu driven programming. 
+•	To understand operators, input and output. 
+•	To apply loops and conditional statements. 
+
+4. Tools Used : 
+•	Python 3 
+•	VS Code / IDLE 
+
+5.	Description : 
+This project simulates a simple billing calculator. The user can choose options from a menu to add item cost, subtract discount, multiply quantity, divide amount, check total bill, or exit. The bill amount is updated after each operation. 
+
+6.	Algorithm : 
+1.	Initialize total bill amount 
+2.	Display billing menu 
+3.	Read user choice 
+4.	If choice is add   add amount to bill 
+5.	If choice is subtract   subtract discount 
+6.	If choice is multiply   multiply quantity 
+7.	If choice is divide   divide amount 
+8.	Display bill amount 
